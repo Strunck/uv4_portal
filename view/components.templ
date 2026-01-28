@@ -1,0 +1,30 @@
+package view
+
+templ value(v string) {
+    <span >{v}</span>
+}
+
+templ unit(u string) {
+    <span >{u}</span>
+}
+
+templ ValueWithUnit(v string, u string) {
+    @value(v)
+    @unit(u)
+}
+
+templ CardForOverview(row string, id string) {
+    <article class="card-overview" class={"r" + row } id={id}>
+    <div>
+        @ValueWithUnit("-12,34", "°C")
+    </div>
+    <div>
+        @ValueWithUnit("-99,99", "°C")
+    </div>
+    </article>
+}
+
+
+templ ServerTime(time string){
+    <span>{time}</span>
+}

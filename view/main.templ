@@ -1,0 +1,40 @@
+package view
+
+import "github.com/Strunck/uv4_portal/state"
+
+
+/*
+main-template: $scope, $page
+	main-view: $index
+		main-article
+*/
+templ MainSection(s *state.Session) {
+	<main>
+		<section id="cards">
+			@CardForOverview("1", "a1")
+			<article class="card-overview" class="r1" id="a2">a2</article>
+			<article class="card-overview" class="r1" id="a3">a3</article>
+			<article class="card-overview" class="r1" id="a4">a4</article>
+			<article class="card-overview" class="r2" id="b1">b1</article>
+			<article class="card-overview" class="r2" id="b2">b2</article>
+			<article class="card-overview" class="r2" id="b3">b3</article>
+			<article class="card-overview" class="r2" id="b4">b4</article>
+		</section>
+	</main>
+}
+
+/*
+main-template: $scope, $page
+	main-view: $index
+		main-article
+*/
+templ MainSectionHub(s *state.Session) {
+	<main>
+		<section id="live">
+			<code>
+				// Newest Signal
+
+			</code>
+		</section>
+	</main>
+}

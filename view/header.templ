@@ -1,0 +1,45 @@
+package view
+
+import "github.com/Strunck/uv4_portal/state"
+
+/*
+hdr-template: $scope
+    hdr-row1
+        hdr-name: $page.name
+        hdr-base: $base, $user
+    hdr-row2
+        hdr-nav: $scope
+            hdr-navul: 
+                hdr-navli: $scope.page["homepage"]
+                hdr-navli: $scope.page["alarm_active"]
+                hdr-navli: $scope.page["alarm_history"]
+*/
+templ Header(s *state.Session) {
+
+    <header>
+        <section id="head1" class="horizontal">
+            <article>
+                <h3 >Home - Übersicht</h3>
+            </article>
+            <article>
+                <h1>User</h1>
+                <div>{s.UserID}</div>
+            </article>
+        </section>
+        <section id="head2">
+            <nav>
+                <ul class="horizontal">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#alarmaktiv">Aktive Alarme</a></li>
+                    <li><a href="#alarmhistorie">Historische Alarme</a></li>
+                    <li><a href="#report">Report</a></li>
+                    <li><a href="#counter">Zähler</a></li>
+                    <li><a href="#service">Serviceseite 🛠</a></li>
+                    <li><a href="#help">Hilfe</a></li>
+                </ul>
+            </nav>
+        </section>
+    </header>
+}
+
+    

@@ -1,0 +1,23 @@
+package view
+
+import "github.com/Strunck/uv4_portal/state"
+
+
+templ Body(s *state.Session) {
+	<!DOCTYPE html>
+<html>
+
+<head>
+    <title>JMobile Clone {s.Base} </title>
+
+    <link rel="stylesheet" href="/assets/uv4.css">
+</head>
+
+<body>
+
+    { children...}
+
+</body>
+
+</html>
+}

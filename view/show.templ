@@ -1,0 +1,51 @@
+package view
+
+import "github.com/Strunck/uv4_portal/state"
+
+/* 
+organisation
+The app has the following structure:
+header:
+    - display $page.name, $page.link.name, $base name and $user name
+    - display the navigation bar depending in $scope
+        - the hdr-nav-bar will have a list of links
+main:
+    - main content
+        - sections for collection all contents
+            - articles for
+aside:
+    - quick link to alarm
+    - array walker
+    - switch $scope
+    - back button
+footer:
+    - if it is displayed, depends on the $page
+Signals for setting up the pages:
+    $scope
+        - scope is representing the different loops
+        - values: home, raum, messung, aggregat, system
+    $page
+        - values: uint of page view
+        - a loop needs multiple pages to display its functionalities
+        - differnt aspects to the functonalies of a programm loop
+    $index
+        - values: scroll index
+        - can represent Raumnummer, Aggregatummer, Messkreis
+*/
+templ Show(s *state.Session) {
+	@Body(s) {
+		@Header(s)
+		@MainSection(s)
+		@Aside(s)
+		@Footer()
+	}
+}
+
+templ ShowHub(s *state.Session) {
+	@Body(s) {
+		@Header(s)
+		@MainSectionHub(s)
+		@Aside(s)
+		@Footer()
+	}
+}
